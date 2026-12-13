@@ -1,12 +1,12 @@
 {
- "format": "absentmotion-community",
+ "format": "zenomotion-community",
  "version": 2,
  "items": [
   {
    "kind": "effect",
    "name": "studio-fx",
    "title": "AE Studio",
-   "creator": "AbsentMotion",
+   "creator": "ZenoMotion",
    "description": "247 effects inspired by the Sapphire plugins for After Effects: glows, glints, flares and light leaks, blurs and defocus, distortions and warps, kaleidoscopes, textures and generators, lightning, film and video damage looks, and dozens of transitions and wipes. Each effect's description names the effect it is based on.",
    "tags": [
     "Glow",
@@ -23,7 +23,7 @@
    "bytes": 392079,
    "sha256": "693686fa5465c0839cd14240bbbae464f5a0da48c851bf63d79c660b690b1f99",
    "minVersion": 61,
-   "credit": "Effect list from krutkrutaya's pull request #81; every shader written new by the AbsentMotion team",
+   "credit": "Effect list from the community; every shader written new by the ZenoMotion team",
    "contents": [
     {
      "id": "studio-fx.advanced-defocus",
@@ -1824,7 +1824,7 @@
    "kind": "effect",
    "name": "compositor-fx",
    "title": "AE Compositor",
-   "creator": "AbsentMotion",
+   "creator": "ZenoMotion",
    "description": "147 effects inspired by the effects that come with After Effects: colour correction, keying and mattes, blurs and sharpening, distortions, noise and generators, stylize looks, simulations and transitions. Each effect's description names the effect it is based on.",
    "tags": [
     "Color",
@@ -1841,7 +1841,7 @@
    "bytes": 156907,
    "sha256": "9390f07d57432a1dbea6a6e57435d0918a9eb333275a4d4a8a6511614d881fba",
    "minVersion": 61,
-   "credit": "Effect list from krutkrutaya's pull request #81; every shader written new by the AbsentMotion team",
+   "credit": "Effect list from the community; every shader written new by the ZenoMotion team",
    "contents": [
     {
      "id": "compositor-fx.3d-glasses",
@@ -2898,7 +2898,7 @@
    "kind": "effect",
    "name": "classic-fx",
    "title": "AE Classic",
-   "creator": "AbsentMotion",
+   "creator": "ZenoMotion",
    "description": "69 effects inspired by the CC effects in After Effects: bends, spheres and other distortions, transitions and wipes, particle systems, rain and snow, light bursts and rays, and stylize looks. Each effect's description names the effect it is based on.",
    "tags": [
     "Distort",
@@ -2915,7 +2915,7 @@
    "bytes": 79810,
    "sha256": "e5af510ed6d38a7b3f98d98986b30a8340eb62ae925907c4896498b3fccf274a",
    "minVersion": 61,
-   "credit": "Effect list from krutkrutaya's pull request #81; every shader written new by the AbsentMotion team",
+   "credit": "Effect list from the community; every shader written new by the ZenoMotion team",
    "contents": [
     {
      "id": "classic-fx.ball-action",
@@ -3459,7 +3459,7 @@
    "kind": "tool",
    "name": "frame-grab",
    "title": "Frame Grab",
-   "creator": "AbsentMotion",
+   "creator": "ZenoMotion",
    "description": "Takes the frame at the playhead at full project quality and copies it to the clipboard, saves it as a PNG, or both.",
    "tags": [
     "Screenshot",
@@ -3476,7 +3476,7 @@
    "kind": "tool",
    "name": "text-physics",
    "title": "Text Physics",
-   "creator": "AbsentMotion",
+   "creator": "ZenoMotion",
    "description": "Drops text with gravity onto a floor where it bounces and settles. Makes position and rotation keyframes you can edit.",
    "tags": [
     "Text",
@@ -3493,7 +3493,7 @@
    "kind": "tool",
    "name": "background-gradient",
    "title": "Background Gradient",
-   "creator": "AbsentMotion",
+   "creator": "ZenoMotion",
    "description": "Gives Home a gradient background in your colours. Run it again to change it, or choose Remove to go back.",
    "tags": [
     "Background"
@@ -3509,7 +3509,7 @@
    "kind": "tool",
    "name": "build-timer",
    "title": "Build Timer",
-   "creator": "AbsentMotion",
+   "creator": "ZenoMotion",
    "description": "Shows at the top of the editor how long you have worked on the project. It pauses when you stop editing.",
    "tags": [
     "Timer"
@@ -3525,8 +3525,8 @@
    "kind": "brush",
    "name": "dry-ink",
    "title": "Dry Ink",
-   "creator": "AbsentMotion",
-   "description": "A rough, dry ink brush made by the AbsentMotion team: a ragged tip with gaps and a light paper grain. Press harder for a wider, darker line.",
+   "creator": "ZenoMotion",
+   "description": "A rough, dry ink brush made by the ZenoMotion team: a ragged tip with gaps and a light paper grain. Press harder for a wider, darker line.",
    "tags": [
     "Ink",
     "Sketch",
@@ -7431,7 +7431,7 @@
    "name": "preview-1280-vegas-pro-real",
    "title": "Preview 1280 Vegas Pro REAL",
    "creator": "OrenEffects2026",
-   "description": "1st Preview 1280 ever made on AbsentMotion",
+   "description": "1st Preview 1280 ever made on ZenoMotion",
    "tags": [
     "Edit"
    ],
@@ -8209,7 +8209,7 @@
    "kind": "effect",
    "name": "fun-pack",
    "title": "Fun Pack",
-   "creator": "AbsentMotion",
+   "creator": "ZenoMotion",
    "description": "Jelly Wobble makes a layer wobble like jelly and Candy Glow paints it in shifting rainbow colors.",
    "tags": [
     "Distort",
