@@ -17,6 +17,7 @@
  "bytes": 3036294,
  "sha256": "d246bd345f5f23c227d2f67b9d08285225e3085a6f79c1c14e7b01cb64ee1507",
  "credit": "Effects by Toji Motion and Tanryu, collected by anxyis (anxy-patches), GPL-3.0",
+ "licence": "GPL-3.0",
  "contents": [
   {
    "id": "toji-motion.2d-grass",

@@ -126,5 +126,5 @@ A person checks every effect before it goes up.
 - No effects taken or converted from another app's files. Making your own effect that looks like one in another app is fine: say what inspired it.
 - One effect file is 512 KB or smaller, and a pack holds up to 20 effects.
 - Every effect has a small and a large thumbnail (see [Thumbnails](#thumbnails)).
-- Effects are shared under CC BY 4.0 per [LICENSE-ITEMS.md](../LICENSE-ITEMS.md), unless the effect's `licence` field says otherwise.
+- Effects are shared under CC BY 4.0 per [LICENSE-ITEMS.md](../LICENSE-ITEMS.md), unless the effect's `licence` field or its `credit` names another licence (for example GPL-3.0, or "No licence given").
 - If something you made was shared here and you want it taken down, [open an issue](https://github.com/wonderwaves-creator/ZenoMotion-Community/issues) or contact the repository owner on GitHub.

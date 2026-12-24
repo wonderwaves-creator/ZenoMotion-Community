@@ -41,7 +41,7 @@ Only the maintainer adds items to this repository. Everything is checked by a pe
 - Tools (`.amtool`) must be 2 MB or smaller, with readable source and the Rust or C source of every `.wasm` file. A tool may not use the network unless it declares it.
 - Edits can use clips from shows, anime, films and music videos. If you share someone else's edit, project, preset or art, credit them in the description. Paid assets are not allowed.
 - If something you made was shared here and you want it taken down, [open an issue](https://github.com/wonderwaves-creator/ZenoMotion-Community/issues) or contact the repository owner on GitHub.
-- Items are shared under CC BY 4.0 per [LICENSE-ITEMS.md](LICENSE-ITEMS.md). Clips from shows, anime and films in an edit stay with their owners and are not part of that licence.
+- Items are shared under CC BY 4.0 per [LICENSE-ITEMS.md](LICENSE-ITEMS.md), unless an item's `licence` or `credit` names another licence (some effect packs are GPL-3.0 or have no licence given). Clips from shows, anime and films in an edit stay with their owners and are not part of that licence.
 
 ## Pictures
 
@@ -67,6 +67,7 @@ Every picture in the Community tab shows the item itself.
 ```
 README.md                       overview, usage, and rules
 LICENSE-ITEMS.md                item licence (CC BY 4.0)
+LICENSE-GPL-3.0.txt             GPL-3.0 text for scripts/ and items that use it
 index.json                      generated index of all items
 bundles/README.md               what goes in bundles/
 bundles/<name>/<name>.absproj   Community bundle (at most 20 MB)
