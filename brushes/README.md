@@ -1,10 +1,10 @@
 # Brushes
 
-Drawing brushes people made for [ZenoMotion](https://github.com/wonderwaves-creator/ZenoMotion). Each folder holds one brush: `<name>.ambrush` (at most 1 MB) and `item.json` (its details).
+Drawing brushes people made for [ZenoMotion](https://zenomotion.pages.dev). Each folder holds one brush: `<name>.ambrush` (at most 1 MB) and `item.json` (its details).
 
 ## Using a brush
 
-In ZenoMotion 5.5 or later, open a drawing (or **Draw on Layer**, or the **Mask Brush**), pick the **Brush** tool, open its settings, tap **Brush type** and then **More brushes…**. The **Community** list shows every brush here; tap one to add it and draw with it. Added brushes stay in the **Installed** list.
+In ZenoMotion 1.0 or later, open a drawing (or **Draw on Layer**, or the **Mask Brush**), pick the **Brush** tool, open its settings, tap **Brush type** and then **More brushes…**. The **Community** list shows every brush here; tap one to add it and draw with it. Added brushes stay in the **Installed** list.
 
 You can also download an `.ambrush` file and add it with **Import brushes** in the same window.
 
@@ -69,7 +69,7 @@ ZenoMotion can also import Photoshop `.abr` (picture tips), Procreate `.brush` a
 
 ## Sharing it
 
-Upload the `.ambrush` file to any file hosting website and send the link with the [Community form](https://github.com/wonderwaves-creator/ZenoMotion/issues). Write in the description that it is a brush and what it is good for. Brushes are shared under CC BY 4.0 like everything else here.
+Upload the `.ambrush` file to any file hosting website and send the link in a new [Community submission issue](https://github.com/wonderwaves-creator/ZenoMotion-Community/issues/new). Say that it is a **Brush** and what it is good for. Brushes are shared under CC BY 4.0 like everything else here.
 
 ## For the maintainer
 

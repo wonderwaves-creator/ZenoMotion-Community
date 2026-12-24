@@ -1,6 +1,6 @@
 # Tools
 
-Custom tools people made for [ZenoMotion](https://github.com/wonderwaves-creator/ZenoMotion). A tool is a small program that adds something to the app: a form in **Home > Tools**, a button in a layer's tools, a label at the top of the editor, or a background for Home.
+Custom tools people made for [ZenoMotion](https://zenomotion.pages.dev). A tool is a small program that adds something to the app: a form in **Home > Tools**, a button in a layer's tools, a label at the top of the editor, or a background for Home.
 
 Each folder holds one tool:
 
@@ -11,7 +11,7 @@ Each folder holds one tool:
 
 ## Using a tool
 
-In ZenoMotion 5.5 or later, open **Home > Community > Tools**, tap a tool, read what it may do, and tap **Add**. You find it in **Home > Tools**, where you can turn it on or off, change its settings, or remove it.
+In ZenoMotion 1.0 or later, open **Home > Community > Tools**, tap a tool, read what it may do, and tap **Add**. You find it in **Home > Tools**, where you can turn it on or off, change its settings, or remove it.
 
 Tools can only be added from Community. Normal builds of the app do not open `.amtool` files.
 
@@ -19,7 +19,7 @@ Every tool here is checked and signed by the maintainer before it appears. The a
 
 ## Making your own tool
 
-A tool is written in JavaScript. Heavy maths can go in WebAssembly modules built from Rust or C. The full guide, with every setting, event and permission, is [docs/TOOLS.md](https://github.com/wonderwaves-creator/ZenoMotion/blob/main/docs/TOOLS.md) in the ZenoMotion repository.
+A tool is written in JavaScript. Heavy maths can go in WebAssembly modules built from Rust or C. The full guide, with every setting, event and permission, is `docs/TOOLS.md` in the ZenoMotion source repository; ask the maintainer for a copy. The essentials are below.
 
 An `.amtool` file is a ZIP archive with these files side by side, without folders:
 
@@ -46,7 +46,7 @@ It packs the files above from the `my-tool` folder and leaves out everything els
 ## Sharing it
 
 - Upload the tool's folder (as a ZIP) or the unsigned `.amtool` to any file hosting website.
-- Send the link with the [Community form](https://github.com/wonderwaves-creator/ZenoMotion/issues) and choose **Tool**.
+- Send the link in a new [Community submission issue](https://github.com/wonderwaves-creator/ZenoMotion-Community/issues/new) and say it is a **Tool**.
 - Send the Rust or C source of every `.wasm` file with it.
 
 A tool is only added when:

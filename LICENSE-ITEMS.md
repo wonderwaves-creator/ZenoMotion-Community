@@ -10,5 +10,6 @@ that an edit uses belong to their owners and are not licensed here.
 By sending an item, the sender confirms they made it, or credit who made it in its description, and agree to share their
 own work in it under these terms. If something you made was shared here and you want it taken down, contact the repository owner.
 
-The `scripts/` folder is part of AbsentMotion and follows the licence of the AbsentMotion project (GPL-3.0). Custom
-tools in `tools/` will state their own licence in their `tool.json`.
+The `scripts/` folder is based on AbsentMotion Community scripts created in November 2026, when AbsentMotion was
+licensed under GPL-3.0, and stays under the GNU General Public License version 3 (GPL-3.0,
+https://www.gnu.org/licenses/gpl-3.0.html). Custom tools in `tools/` will state their own licence in their `tool.json`.

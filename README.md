@@ -1,12 +1,12 @@
 # ZenoMotion Community
 
-Things people made with [ZenoMotion](https://github.com/wonderwaves-creator/ZenoMotion): project bundles, layer presets, effects, drawing brushes and custom tools.
+Things people made with [ZenoMotion](https://zenomotion.pages.dev): project bundles, layer presets, effects, drawing brushes and custom tools.
 
-**Share your own: [send it with the Community form](https://github.com/wonderwaves-creator/ZenoMotion/issues).** Upload the file to any file hosting website (an anonymous one, Google Drive or MEGA) and paste the link in the form.
+**Share your own: [open a Community submission issue](https://github.com/wonderwaves-creator/ZenoMotion-Community/issues/new).** Upload the file to any file hosting website (an anonymous one, Google Drive or MEGA) and paste the link, saying what kind of item it is (Project, Preset, Effect, Brush or Tool).
 
 ## Using items
 
-In ZenoMotion 5.2 or later, open **Home > Community**, tap an item, and tap **Add**.
+In ZenoMotion 1.0 or later, open **Home > Community**, tap an item, and tap **Add**.
 
 You can also download an item file from GitHub and import it yourself:
 
@@ -15,9 +15,9 @@ You can also download an item file from GitHub and import it yourself:
 
 A preset goes into **My Presets** instead of opening as a project. An effect goes into **Effects > Added**.
 
-Brushes are in the drawing tools instead (ZenoMotion 5.5 or later): pick the **Brush** tool, open its settings, tap **Brush type**, **More brushes…** and **Community**. See [brushes/README.md](brushes/README.md).
+Brushes are in the drawing tools instead (ZenoMotion 1.0 or later): pick the **Brush** tool, open its settings, tap **Brush type**, **More brushes…** and **Community**. See [brushes/README.md](brushes/README.md).
 
-Tools are in **Home > Community > Tools** (ZenoMotion 5.5 or later): tap a tool and tap **Add**. Tools can't be added from a file in normal builds of the app. See [tools/README.md](tools/README.md).
+Tools are in **Home > Community > Tools** (ZenoMotion 1.0 or later): tap a tool and tap **Add**. Tools can't be added from a file in normal builds of the app. See [tools/README.md](tools/README.md).
 
 ## Sharing your own
 
@@ -26,10 +26,10 @@ Only the maintainer adds items to this repository. Everything is checked by a pe
 - For a project bundle, open your project in ZenoMotion, go to **Export**, tap the arrow next to **Project Bundle**, and choose **Community bundle**.
 - For a preset, go to **Home > Templates > My Presets**, open the preset's menu, and tap **Share to Community**. This saves a preset bundle: an `.absproj` file with the preset on its placeholder picture or video.
 - Upload the `.absproj` file to any file hosting website: an anonymous one works, and so do Google Drive and MEGA. Anyone with the link must be able to download it.
-- Paste the link in the [Community form](https://github.com/wonderwaves-creator/ZenoMotion/issues) (also at the top of the Community tab in the app) and choose Project, Preset, Effect or Tool.
+- Paste the link in a new [Community submission issue](https://github.com/wonderwaves-creator/ZenoMotion-Community/issues/new) and say whether it is a Project, Preset, Effect, Brush or Tool.
 - To make an effect, read [effects/README.md](effects/README.md): it explains the effect file, its settings and its shader, with an example.
 - To make a brush, read [brushes/README.md](brushes/README.md): it explains the `.ambrush` file, its settings and its pictures.
-- To make a tool, read [tools/README.md](tools/README.md). Choose **Tool** in the form and send the tool's folder, or an unsigned `.amtool` made with `java tools/ToolPack.java pack <folder> <out.amtool>` in the ZenoMotion repository. The maintainer checks and signs every tool before it appears.
+- To make a tool, read [tools/README.md](tools/README.md). Say it is a **Tool** and send the tool's folder, or an unsigned `.amtool` made with `java tools/ToolPack.java pack <folder> <out.amtool>` in the ZenoMotion source repository. The maintainer checks and signs every tool before it appears.
 
 ## Rules
 
@@ -40,7 +40,7 @@ Only the maintainer adds items to this repository. Everything is checked by a pe
 - Brush files (`.ambrush`) must be 1 MB or smaller and made by you: no brushes that came with another app or from a paid or personal-use-only pack.
 - Tools (`.amtool`) must be 2 MB or smaller, with readable source and the Rust or C source of every `.wasm` file. A tool may not use the network unless it declares it.
 - Edits can use clips from shows, anime, films and music videos. If you share someone else's edit, project, preset or art, credit them in the description. Paid assets are not allowed.
-- If something you made was shared here and you want it taken down, contact **comett1225** on Discord.
+- If something you made was shared here and you want it taken down, [open an issue](https://github.com/wonderwaves-creator/ZenoMotion-Community/issues) or contact the repository owner on GitHub.
 - Items are shared under CC BY 4.0 per [LICENSE-ITEMS.md](LICENSE-ITEMS.md). Clips from shows, anime and films in an edit stay with their owners and are not part of that licence.
 
 ## Pictures

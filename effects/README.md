@@ -1,6 +1,6 @@
 # Effects
 
-Effects people made for [ZenoMotion](https://github.com/wonderwaves-creator/ZenoMotion). Each folder holds one effect (`.json`) or a pack of effects (`.abmfx`, ZenoMotion's own effect pack format).
+Effects people made for [ZenoMotion](https://zenomotion.pages.dev). Each folder holds one effect (`.json`) or a pack of effects (`.abmfx`, ZenoMotion's own effect pack format).
 
 ## Using an effect
 
@@ -116,7 +116,7 @@ An effect without both thumbnails, or with thumbnails of the wrong size or kind,
 1. Test it in ZenoMotion first. If the app says **Doesn't work on this device**, the shader has a mistake.
 2. Put the `.json` or `.abmfx` file and a `thumbs` folder with every effect's thumbnails in one ZIP file.
 3. Upload the ZIP file to any file hosting website (an anonymous one, Google Drive or MEGA). Anyone with the link must be able to download it.
-4. Send the link with the [Community form](https://github.com/wonderwaves-creator/ZenoMotion/issues) and choose **Effect**.
+4. Send the link in a new [Community submission issue](https://github.com/wonderwaves-creator/ZenoMotion-Community/issues/new) and say it is an **Effect**.
 
 A person checks every effect before it goes up.
 
@@ -127,4 +127,4 @@ A person checks every effect before it goes up.
 - One effect file is 512 KB or smaller, and a pack holds up to 20 effects.
 - Every effect has a small and a large thumbnail (see [Thumbnails](#thumbnails)).
 - Effects are shared under CC BY 4.0 per [LICENSE-ITEMS.md](../LICENSE-ITEMS.md), unless the effect's `licence` field says otherwise.
-- If something you made was shared here and you want it taken down, contact **comett1225** on Discord.
+- If something you made was shared here and you want it taken down, [open an issue](https://github.com/wonderwaves-creator/ZenoMotion-Community/issues) or contact the repository owner on GitHub.
